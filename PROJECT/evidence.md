@@ -49,8 +49,15 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 ## EN-GB · S05
 
 - Prediction before running (input → expected result):
+	- 0 -> 00000000 -> 00
+	- 5 -> 00000101 -> 05
+	- 255 -> 11111111 -> FF
 - Observed result and comparison with my prediction:
+	- 0 -> 00000000 -> AA
+	- 5 -> 00000101 -> Fundefined
+	- 255 -> 11111111 -> NaN
 - What I changed in lab.js and why:
+	- wrote the full array of characters, found out that in javascript the / operator returns floats always so I used Math.floor(), simplified the algorithm generally, it was more verbose than needed
 - Confirmation: the change appears in my repository after pushing:
 
 ### What I need to resume work

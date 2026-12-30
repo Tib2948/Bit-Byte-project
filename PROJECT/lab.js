@@ -27,7 +27,12 @@
     validateByte(u);
     // S05 TODO: exact two uppercase hexadecimal characters. Example: 5 -> '05'.
     // S05 TODO: Returnați exact două caractere hexazecimale, cu litere majuscule. Exemplu: 5 -> '05'.
-    return null;
+    const hexLetters = "0123456789ABCDEF";
+    
+    let first_digit = Math.floor(u / 16);
+    let second_digit = u % 16;
+
+    return hexLetters[first_digit] + hexLetters[second_digit];
   }
 
   function asSigned8(u) {
@@ -56,5 +61,5 @@
     }
   }
 
-  global.ByteLab = Object.freeze({parseByte, toBinary8, toHex8, asSigned8, countOnes8, parityBit8});
+  global.ByteLab = Object.freeze({ parseByte, toBinary8, toHex8, asSigned8, countOnes8, parityBit8 });
 })(typeof globalThis !== 'undefined' ? globalThis : window);
