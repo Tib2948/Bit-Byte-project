@@ -62,9 +62,9 @@ Salvați aceste însemnări înainte de commitul final. După ultimul push, veri
 
 ### What I need to resume work
 
-- My repository URL:
+- My repository URL: https://github.com/Tib2948/Bit-Byte-project/tree/main
 - Local folder:
-- Completed stage and branch:
+- Completed stage and branch: S05
 - First check at the next seminar:
 
 ## EN-GB · S06
